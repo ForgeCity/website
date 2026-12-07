@@ -107,7 +107,7 @@
         <path d="M378 220 H548" stroke="url(#outGrad)" stroke-width="14" stroke-linecap="butt"/>
         <path d="M528 204 L552 220 L528 236" fill="none" stroke="#FFA414" stroke-width="4" stroke-linejoin="miter"/>
         <text class="out-label" x="392" y="196">What’s next</text>
-        <text class="label" x="392" y="262" style="font-size:11px">Clarity → Momentum</text>
+        <text class="label sub" x="392" y="262">Clarity → Momentum</text>
         <g id="pulses">
           <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="0s"><mpath href="#s1"/></animateMotion></circle>
           <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin=".7s"><mpath href="#s2"/></animateMotion></circle>
@@ -485,7 +485,7 @@
           <text x="130" y="44" class="hl-lab hl-on">Act while it matters</text>
           <line x1="400" y1="236" x2="400" y2="250" stroke="#9FB2C3" stroke-dasharray="3 5"/>
           <circle cx="400" cy="234" r="6" fill="#0A1E31" stroke="#9FB2C3" stroke-width="2.5"/>
-          <text x="396" y="214" class="hl-lab" text-anchor="end">After the usual approval rounds</text>
+          <text x="500" y="192" class="hl-lab" text-anchor="end">After the usual</text><text x="500" y="210" class="hl-lab" text-anchor="end">approval rounds</text>
           <text x="48" y="276" class="hl-axis">Idea</text>
           <text x="500" y="276" class="hl-axis" text-anchor="end">Time →</text>
           <text x="40" y="36" class="hl-axis" text-anchor="end" transform="rotate(-90 40 36)">Relevance</text>
@@ -833,6 +833,8 @@
     function size(){ win.style.width = items[i].getBoundingClientRect().width + 'px'; }
     function go(k){ i=k; list.style.transform='translateY(' + (-i * 100 / n) + '%)'; size(); }
     if(document.fonts && document.fonts.ready){ document.fonts.ready.then(size); }
+    if(window.ResizeObserver){ try{ new ResizeObserver(size).observe(list); }catch(e){} }
+    if(document.fonts && document.fonts.addEventListener){ document.fonts.addEventListener('loadingdone', size); }
     window.addEventListener('resize', size);
     go(0);
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
