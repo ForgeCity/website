@@ -234,6 +234,30 @@
 .tier-h.pro{color:var(--honey-ink)}
 .tier-h + .feat-grid{margin-top:20px}
 .feat.pro{background:#FFF8EC;border-color:#EAD6B3}
+
+.funnel{margin-top:44px;background:#fff;border:1px solid var(--rule);padding:clamp(20px,3vw,36px) clamp(16px,3vw,36px) 18px}
+.fn-bars{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fn-bars li{display:flex;justify-content:center}
+.fn-bar{width:var(--w);min-width:200px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:14px 18px;background:var(--c);color:#fff;text-decoration:none;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%);transition:transform .2s,filter .2s}
+.fn-bar:hover,.fn-bar:focus-visible{transform:scale(1.02);filter:brightness(1.08)}
+.fn-bar.last{color:var(--slate)}
+.fn-n{font-family:var(--font-mono);font-size:12px;width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(255,255,255,.2);flex:none}
+.fn-bar.last .fn-n{background:rgba(65,72,82,.15)}
+.fn-name{font-family:var(--font-display);font-weight:720;font-stretch:108%;font-size:17px}
+.fn-count{font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;opacity:.9;text-align:right}
+.fn-hint{margin-top:14px;text-align:center;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fn-steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.fn-step{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--c);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:96px}
+.fn-step:target{box-shadow:0 0 0 3px rgba(240,122,26,.35)}
+.fn-tag{display:flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+.fn-tag .fn-n{background:var(--c);color:#fff}
+.fn-step h3{font-size:19px;font-weight:720;font-stretch:106%}
+.fn-step p{color:var(--muted);font-size:15px}
+.fn-back{margin-top:auto;padding-top:6px;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--forge-ink);text-decoration:none}
+.fn-back:hover{text-decoration:underline;text-underline-offset:4px}
+#funnel{scroll-margin-top:90px}
+@media (max-width:1020px){.fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fn-steps{grid-template-columns:minmax(0,1fr)}.fn-bar{min-width:0;padding:12px 14px;gap:8px}.fn-name{font-size:15px}.fn-count{font-size:10.5px}.fn-bars li:nth-child(n+3) .fn-count{display:none}}
 </style>
 </head>
 <body>
@@ -371,38 +395,49 @@
     <h2 id="engineTitle" class="h2">A cute little guy. A serious engine behind him.</h2>
     <p class="lede">Queuey works like a funnel. Thousands of titles go in. A few clear picks come out, each with a reason you can understand.</p>
 
-    <div class="pipe" role="list">
-      <div class="stage" role="listitem">
-        <div class="bar">Every title</div>
-        <p class="count">Thousands</p>
+    <div class="funnel" id="funnel">
+      <ol class="fn-bars">
+        <li><a class="fn-bar" href="#stage-1" style="--w:100%;--c:#2F6386"><span class="fn-n">1</span><span class="fn-name">Every title</span><span class="fn-count">Thousands</span></a></li>
+        <li><a class="fn-bar" href="#stage-2" style="--w:84%;--c:#3B7896"><span class="fn-n">2</span><span class="fn-name">Your services</span><span class="fn-count">What you have</span></a></li>
+        <li><a class="fn-bar" href="#stage-3" style="--w:68%;--c:#3B8C88"><span class="fn-n">3</span><span class="fn-name">Your rules</span><span class="fn-count">What fits</span></a></li>
+        <li><a class="fn-bar" href="#stage-4" style="--w:52%;--c:#8E8F5F"><span class="fn-n">4</span><span class="fn-name">Your taste</span><span class="fn-count">What you’ll love</span></a></li>
+        <li><a class="fn-bar last" href="#stage-5" style="--w:36%;--c:#EFBB72"><span class="fn-n">5</span><span class="fn-name">Tonight</span><span class="fn-count">One pick</span></a></li>
+      </ol>
+      <p class="fn-hint">Tap a stage to see how it works.</p>
+    </div>
+
+    <ol class="fn-steps">
+      <li class="fn-step" id="stage-1" style="--c:#2F6386">
+        <span class="fn-tag"><span class="fn-n">1</span>Every title · Thousands</span>
         <h3>A living catalogue</h3>
         <p>Shows and movies across U.S. streaming services, refreshed every night with where to watch, trailers, and content reviews.</p>
-      </div>
-      <div class="stage" role="listitem">
-        <div class="bar">Your services</div>
-        <p class="count">What you have</p>
+        <a class="fn-back" href="#funnel">↑ Back to the funnel</a>
+      </li>
+      <li class="fn-step" id="stage-2" style="--c:#3B7896">
+        <span class="fn-tag"><span class="fn-n">2</span>Your services · What you have</span>
         <h3>What you can watch</h3>
         <p>Filtered to the services your household pays for, so nothing on the list is out of reach.</p>
-      </div>
-      <div class="stage" role="listitem">
-        <div class="bar">Your rules</div>
-        <p class="count">What fits</p>
+        <a class="fn-back" href="#funnel">↑ Back to the funnel</a>
+      </li>
+      <li class="fn-step" id="stage-3" style="--c:#3B8C88">
+        <span class="fn-tag"><span class="fn-n">3</span>Your rules · What fits</span>
         <h3>What suits who’s watching</h3>
         <p>Age ratings, comfort levels, language, and mood. For a group, everyone’s rules hold at once.</p>
-      </div>
-      <div class="stage" role="listitem">
-        <div class="bar">Your taste</div>
-        <p class="count">What you’ll love</p>
+        <a class="fn-back" href="#funnel">↑ Back to the funnel</a>
+      </li>
+      <li class="fn-step" id="stage-4" style="--c:#8E8F5F">
+        <span class="fn-tag"><span class="fn-n">4</span>Your taste · What you’ll love</span>
         <h3>What matches your taste</h3>
         <p>Ranked by a taste profile built from what you’ve loved, liked, rewatched, and passed on.</p>
-      </div>
-      <div class="stage" role="listitem">
-        <div class="bar">Tonight</div>
-        <p class="count">One pick</p>
+        <a class="fn-back" href="#funnel">↑ Back to the funnel</a>
+      </li>
+      <li class="fn-step" id="stage-5" style="--c:#EFBB72">
+        <span class="fn-tag"><span class="fn-n">5</span>Tonight · One pick</span>
         <h3>A clear answer</h3>
         <p>Queuey’s Top Match, with a plain reason why: “Like Andor, which you loved.”</p>
-      </div>
-    </div>
+        <a class="fn-back" href="#funnel">↑ Back to the funnel</a>
+      </li>
+    </ol>
 
     <div class="fingerprint">
       <div>
