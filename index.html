@@ -3,39 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ForgeCity</title>
-<meta name="description" content="ForgeCity is an independent strategy, design, and innovation partner. We connect business, technology, commercial thinking, and creative problem-solving with experience-led thinking and thoughtfully applied AI, to turn complexity into clarity and insight into progress.">
-<meta property="og:title" content="ForgeCity | Turn complexity into simplicity. Forge what's next.">
-<meta property="og:description" content="Independent, founder-led strategy, design, and innovation for technology companies, growing businesses, and the leaders who run them.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://forgecity.org/">
-<meta name="theme-color" content="#102B46">
+<title>ForgeCity | A software product studio</title>
+<meta name="description" content="ForgeCity is a boutique design and innovation studio building software in two arms: consumer products that make entertainment personal and fun again, and business tools that take the friction out of work.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ForgeCity","legalName":"ForgeCity LLC","url":"https://forgecity.org/","email":"contact@forgecity.org","description":"Independent strategy, design, and innovation partner.","areaServed":"US","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"}}
-</script>
-<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#F6F3EE">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://forgecity.org/">
+<meta property="og:title" content="ForgeCity | A software product studio">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5.0.18/wdth.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.0.20/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.0.20/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.0.20/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.0.13/400.css">
+<link rel="stylesheet" href="studio.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ForgeCity","legalName":"ForgeCity LLC","url":"https://forgecity.org/","email":"contact@forgecity.org","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"}}</script>
 </head>
 <body>
 
-<!-- Reusable monogram -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="gOrange" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#EE6510"/>
-      <stop offset="1" stop-color="#FFA414"/>
-    </linearGradient>
-    <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14406B"/>
-      <stop offset="1" stop-color="#0C2440"/>
-    </linearGradient>
-    <linearGradient id="coneGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F6386" stop-opacity="1"/><stop offset="1" stop-color="#2F6386" stop-opacity=".22"/></linearGradient>
+    <linearGradient id="gOrange" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#EE6510"/><stop offset="1" stop-color="#FFA414"/></linearGradient>
+    <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14406B"/><stop offset="1" stop-color="#0C2440"/></linearGradient>
     <symbol id="mono" viewBox="0 0 528 422">
       <path fill="url(#gOrange)" d="M0 240V115A115 115 0 0 1 115 0H528V76H146A50 50 0 0 0 96 126V240Z"/>
       <path fill="var(--mono-f, url(#gNavy))" d="M0 422V235A97 97 0 0 1 97 138H528V222H99V422Z"/>
@@ -44,20 +35,17 @@
   </defs>
 </svg>
 
-<header class="site-header">
+<header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="ForgeCity home">
-      <svg viewBox="0 0 528 422" style="--mono-f:#E9EEF2" aria-hidden="true"><use href="#mono"/></svg>
-      <span class="wordmark"><b>FORGE</b><span>CITY</span></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
-    <nav class="nav" id="siteNav" aria-label="Primary">
-      <a href="#approach">Approach</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#work">Work</a>
-      <a href="#clients">Who we help</a>
-      <a href="about.html">About</a>
-      <a class="btn btn-primary" href="#contact">Start a conversation</a>
+    <a class="brand" href="#top" aria-label="ForgeCity home"><svg viewBox="0 0 528 422" aria-hidden="true"><use href="#mono"/></svg><span class="wordmark">FORGE<span>CITY</span></span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#build">What we build</a>
+      <a href="#consumer">Consumer</a>
+      <a href="#business">Business</a>
+      <a href="#studio">Studio</a>
+      <a href="#about">About</a>
+      <a class="btn btn-ink" href="#investors">Investors</a>
     </nav>
   </div>
 </header>
@@ -65,687 +53,262 @@
 <main id="top">
 
 <!-- HERO -->
-<section class="hero dark" aria-labelledby="heroTitle">
-  <div class="hero-grid-bg"></div>
+<section class="hero" aria-labelledby="heroTitle">
   <div class="wrap">
     <div>
-      <p class="eyebrow rise">Independent strategy, design &amp; innovation</p>
-      <h1 id="heroTitle" class="rise"><span class="sr-only">Turn complexity into simplicity, authenticity, capacity, and velocity. Forge what’s next.</span><span aria-hidden="true">Turn complexity <span class="rot">into <span class="stem-window" id="stemWindow"><span class="stems" id="stems"><span>simpli</span><span>authenti</span><span>capa</span><span>velo</span></span></span><span class="city">city</span>.</span> <em>Forge what’s next.</em></span></h1>
-      <p class="lede rise">ForgeCity starts and ends with people: who they uniquely are, how they think, and what they believe about themselves. It’s a messy and complicated starting line, but it’s critical to the race ahead. Do this and you will find what works, what’s missing, and what’s holding progress back. A simple, process-oriented approach can unify business, technology, commercial thinking, and personal growth into measurable results.</p>
-      <div class="hero-cta rise">
-        <a class="btn btn-primary" href="#contact">Start a conversation <span class="arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#capabilities">See what we do</a>
+      <p class="kicker rv"><b>ForgeCity</b> · A software product studio · Dallas</p>
+      <h1 id="heroTitle" class="rv"><span class="sr-only">Turn complexity into simplicity, specificity, and authenticity.</span><span aria-hidden="true">Turn complexity <span class="rot">into <span class="stem-window" id="stemWindow"><span class="stems" id="stems"><span>simpli</span><span>specifi</span><span>authenti</span></span></span><span class="city">city</span>.</span></span></h1>
+      <p class="lede rv">ForgeCity is a boutique design and innovation studio. We build software that takes something complicated and makes it feel simple: at home, by helping people find what they’ll love to watch, hear, and read; and at work, by taking the friction out of getting things done.</p>
+      <div class="cta rv">
+        <a class="btn btn-ink" href="#build">What we build <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-line" href="#investors">For investors</a>
       </div>
-      <div class="hero-meta" aria-label="Operating model">
-        <span>Boutique</span><span>Founder-led</span><span>Human-led, AI-enhanced</span>
+      <div class="media-row rv" aria-label="Our two arms">
+        <a class="on" href="#consumer">Consumer · Entertainment</a><a href="#business">Business · Productivity</a>
       </div>
     </div>
 
-    <figure style="margin:0" aria-label="Five disciplines converging into a single path forward">
-      <svg class="converge" viewBox="0 0 560 440" role="img" aria-labelledby="convTitle">
-        <title id="convTitle">Strategy, technology, commercial, design and innovation strands converge into one path labelled What's next</title>
-        <defs>
-          <linearGradient id="outGrad" x1="0" x2="1">
-            <stop offset="0" stop-color="#F07A1A"/>
-            <stop offset="1" stop-color="#FFA414"/>
-          </linearGradient>
-        </defs>
-        <g id="strands">
-          <path id="s1" class="strand" stroke="#2F6386" d="M8 52 H150 C250 52 270 220 360 220"/>
-          <path id="s2" class="strand" stroke="#4A7FA5" d="M8 136 H150 C240 136 280 220 360 220"/>
-          <path id="s3" class="strand" stroke="#C79A45" d="M8 220 H360"/>
-          <path id="s4" class="strand" stroke="#3B8C88" d="M8 304 H150 C240 304 280 220 360 220"/>
-          <path id="s5" class="strand" stroke="#62A9A4" d="M8 388 H150 C250 388 270 220 360 220"/>
-        </g>
-        <text class="label" x="8" y="38">Strategy</text>
-        <text class="label" x="8" y="122">Technology</text>
-        <text class="label" x="8" y="206">Commercial</text>
-        <text class="label" x="8" y="290">Design</text>
-        <text class="label" x="8" y="374">Innovation</text>
-        <!-- forged seam -->
-        <rect x="350" y="196" width="28" height="48" fill="#0A1E31" stroke="#E9EEF2" stroke-width="2"/>
-        <path d="M378 220 H548" stroke="url(#outGrad)" stroke-width="14" stroke-linecap="butt"/>
-        <path d="M528 204 L552 220 L528 236" fill="none" stroke="#FFA414" stroke-width="4" stroke-linejoin="miter"/>
-        <text class="out-label" x="392" y="196">What’s next</text>
-        <text class="label sub" x="392" y="262">Clarity → Momentum</text>
-        <g id="pulses">
-          <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="0s"><mpath href="#s1"/></animateMotion></circle>
-          <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin=".7s"><mpath href="#s2"/></animateMotion></circle>
-          <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="1.4s"><mpath href="#s3"/></animateMotion></circle>
-          <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="2.1s"><mpath href="#s4"/></animateMotion></circle>
-          <circle class="pulse" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="2.8s"><mpath href="#s5"/></animateMotion></circle>
-        </g>
-      </svg>
-    </figure>
-  </div>
-</section>
-
-<!-- NEEDS -->
-<section aria-labelledby="needsTitle">
-  <div class="wrap">
-    <p class="eyebrow">Where we start</p>
-    <h2 id="needsTitle" class="h2">Most work begins with a sentence like one of these.</h2>
-    <p class="lede">We lead with your problem, not a menu of services. If one of these sounds familiar, we should talk.</p>
-    <div class="needs-grid">
-      <div class="need">
-        <span class="need-tag">Problem framing</span>
-        <q>We have a complex problem, but we’re not sure what the real problem is.</q>
-        <p>We explore before we prescribe, and name the question worth solving.</p>
+    <div class="stage rv" aria-label="Qollage app, For Me screen (illustration)">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="notch"></div>
+          <div class="app-top"><span class="hi">For you tonight</span><span class="me">A</span></div>
+          <div class="tabs"><span class="on">For Me</span><span>Together</span><span>Coming up</span></div>
+          <div class="top-pick">
+            <div class="poster p1"></div>
+            <div>
+              <span class="tp-badge">Top match · 94%</span>
+              <p class="tp-title">The Quiet Harbor</p>
+              <p class="tp-why">Because you loved slow-burn mysteries with a small-town feel.</p>
+              <div class="tp-meta"><span>On your services</span><span>Series</span></div>
+            </div>
+          </div>
+          <div class="row-h"><b>More like your taste</b><small>See all</small></div>
+          <div class="picks">
+            <figure><div class="poster p2"></div><figcaption>Night Market<em>Warm, funny</em></figcaption></figure>
+            <figure><div class="poster p3"></div><figcaption>Cold Front<em>Tense, smart</em></figcaption></figure>
+            <figure><div class="poster p4"></div><figcaption>Fieldwork<em>Gentle, true</em></figcaption></figure>
+          </div>
+          <div class="worth"><span class="ring"></span><p><b>Are my services worth it?</b>One service went unwatched for two months. Pause it and save about $17 a month.</p></div>
+        </div>
       </div>
-      <div class="need">
-        <span class="need-tag">Commercial coherence</span>
-        <q>Our strategy, product, pricing, and go-to-market decisions aren’t connected.</q>
-        <p>We line up what you build, how you price it, and how you sell it.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">Concept to form</span>
-        <q>We have ideas but need help shaping them into something useful.</q>
-        <p>We turn loose possibilities into a concept, a prototype, or a plan.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">Thinking partner</span>
-        <q>We need an experienced, objective thinking partner.</q>
-        <p>Senior, independent perspective without the overhead of a large firm.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">Momentum</span>
-        <q>We need to simplify, differentiate, and create momentum.</q>
-        <p>We remove friction and focus effort on what moves you forward.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">AI with purpose</span>
-        <q>Everyone says we need AI. We’re not sure where it actually helps.</q>
-        <p>We find where AI adds real capacity, and where it doesn’t belong.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">Scaling the team</span>
-        <q>We’re growing fast, and our sales team hasn’t kept up.</q>
-        <p>We build and scale teams, from the first hires to established organizations.</p>
-      </div>
-      <div class="need">
-        <span class="need-tag">The next stage</span>
-        <q>We’re preparing for investment, a sale, or our next stage of growth.</q>
-        <p>We sharpen the story, the model, and the plan that get you there.</p>
-      </div>
+      <div class="float-tag ft1"><img src="work/qollage-app-icon.webp" alt=""><span><small>Live now</small>Qollage v5.0</span></div>
+      <div class="float-tag ft2"><span><small>Look-alike test</small><b>74%</b> match with viewers</span></div>
     </div>
   </div>
 </section>
 
-<!-- PERSPECTIVE -->
-<section class="perspective" aria-labelledby="perspTitle">
+<!-- STATEMENT -->
+<section class="statement" aria-label="What we believe">
+  <div class="wrap split">
+    <p class="big rv">At home or at work, the best software makes the complicated feel <span>simple</span>, and even <span>fun</span>.</p>
+    <div class="rv">
+      <p class="kicker">Our focus</p>
+      <p class="side" style="margin-top:14px">We take on problems that feel like a chore, whether that’s choosing what to watch tonight or getting through the work week, and design them into something people enjoy using.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE BUILD -->
+<section id="build" aria-labelledby="buildTitle">
   <div class="wrap">
-    <div class="persp-head">
+    <p class="kicker rv"><b>01</b> · What we build</p>
+    <h2 id="buildTitle" class="h2 rv">Two arms. <em>One idea.</em></h2>
+    <p class="lede rv">Everything ForgeCity makes starts with the same move: find what makes something feel like a burden, then design it away. We apply it in two places.</p>
+    <div class="arms">
+      <a class="arm consumer rv" href="#consumer">
+        <span class="arm-k">Consumer software</span>
+        <h3>Entertainment, optimized.</h3>
+        <p>Products that learn what each person loves and find it across every service, so choosing what to watch, hear, or read feels fun again.</p>
+        <ul><li>TV &amp; movies</li><li>Music</li><li>Books</li><li>News</li><li>Podcasts</li></ul>
+        <span class="arm-foot"><b>Live:</b> Qollage <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="arm business rv" href="#business">
+        <span class="arm-k">Business software</span>
+        <h3>Work, optimized.</h3>
+        <p>Tools that cut the busywork, connect scattered information, and turn complicated workflows into a clear next step, so teams spend their time on the work that matters.</p>
+        <ul><li>Productivity</li><li>Workflows</li><li>Decisions</li><li>Teams</li></ul>
+        <span class="arm-foot"><b>Now:</b> In exploration <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONSUMER -->
+<section id="consumer" style="padding-top:0" aria-labelledby="thesisTitle">
+  <div class="wrap">
+    <p class="kicker rv"><b>02</b> · Consumer software</p>
+    <h2 id="thesisTitle" class="h2 rv">More to enjoy. <em>Harder to find.</em></h2>
+    <p class="lede rv">Three shifts have turned entertainment into homework. They show up the same way in TV, music, books, news, and podcasts.</p>
+    <div class="thesis-grid">
+      <div class="shift rv"><span class="n">Abundance</span><h3>More than anyone has time for.</h3><p>Catalogues keep growing while evenings don’t. In TV alone, U.S. households now spend about 12 minutes just deciding what to watch.</p></div>
+      <div class="shift rv"><span class="n">Fragmentation</span><h3>Taste, split into pieces.</h3><p>Every service sees only its own slice of what you like, and favours its own catalogue. Nobody sees the whole person.</p></div>
+      <div class="shift rv"><span class="n">Fatigue</span><h3>Paying for what you don’t use.</h3><p>The typical household spends about $828 a year on streaming video, and more than a third pay for a service they haven’t used in six months.</p></div>
+    </div>
+
+    <div class="bet rv">
       <div>
-        <p class="eyebrow">Perspective</p>
-        <h2 id="perspTitle" class="h2">Where you sit changes the problem.</h2>
+        <p class="kicker"><b>Our bet</b></p>
+        <h3 style="margin-top:16px">A personal layer that sits <em>above</em> the services.</h3>
+        <p>Learn each person’s taste once. Find what they’ll love wherever it lives. Explain every pick in plain words.</p>
       </div>
-      <div class="persp-intro">
-        <p class="lede">ForgeCity’s founder started out designing packaging and brand campaigns, then spent two decades leading sales organizations, from the front line to the executive team. The lesson from both: perspective is powerful. Sit in each seat of an organization and the same problem shows a different angle.</p>
+      <div class="layer" aria-hidden="true">
+        <div class="you"><small>You</small>One taste profile</div>
+        <div class="ar">↓</div>
+        <div class="mid">ForgeCity products<small>Personal, explainable, simple</small></div>
+        <div class="ar">↓</div>
+        <div class="svc"><span>Stream</span><span>Music</span><span>Books</span><span>News</span><span>Pods</span></div>
       </div>
     </div>
+    <p class="labs-note">Sources: Gracenote / Nielsen; Deloitte Digital Media Trends 2026; YouGov 2025.</p>
+  </div>
+</section>
 
-    <div class="persp-problem">
-      <span class="persp-tag">One problem</span>
-      <p>“Growth is unpredictable.”</p>
+<!-- PRODUCT -->
+<section class="product" id="products" aria-labelledby="prodTitle">
+  <div class="wrap">
+    <div class="prod-head rv"><img src="work/qollage-app-icon.webp" alt="Qollage app icon" width="88" height="88"><p class="kicker"><b>Consumer · Our first product</b><br>TV and movies · Live on the web</p></div>
+    <h2 id="prodTitle" class="rv">Qollage</h2>
+    <p class="tag rv">Less scrolling. Better watching.</p>
+    <p class="lede rv">A personal Media &amp; Entertainment assistant for the whole household. Qollage learns what each person likes, finds it across the services they already pay for, and shows which of those services are worth keeping.</p>
+    <div class="proof">
+      <div class="rv"><b>v5.0</b><span>Live at getqollage.com, with iPhone and Android apps next</span></div>
+      <div class="rv"><b>74%</b><span>Look-alike picks matched viewers’ own judgement in a blind test</span></div>
+      <div class="rv"><b>1,800+</b><span>Automated checks run before every change ships</span></div>
+      <div class="rv"><b>$3.99</b><span>a month for Qollage Pro, or $33.99 a year, on top of a free core</span></div>
     </div>
-
-    <div class="seats">
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">The customer</span><p>“I’m not sure it’s worth the price, so I keep putting off the decision.”</p></div>
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true" style="--a:-30deg"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">Brand &amp; marketing</span><p>“Leads spike one month and disappear the next.”</p></div>
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true" style="--a:-60deg"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">The front line</span><p>“Deals that looked certain slip at the last minute.”</p></div>
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true" style="--a:-90deg"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">Managers</span><p>“The pipeline looks full, but the forecast keeps missing.”</p></div>
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true" style="--a:-120deg"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">The executive team</span><p>“We can’t plan hiring or spend when every quarter is a surprise.”</p></div>
-      <div class="seat"><svg class="angle" viewBox="0 0 40 40" aria-hidden="true" style="--a:-150deg"><path class="cone" d="M20 20 L39.5 13 L39.5 27 Z"/><circle cx="20" cy="20" r="3.4"/></svg><span class="seat-name">Owners &amp; investors</span><p>“It’s hard to tell a growth story we can’t predict.”</p></div>
-    </div>
-
-    <div class="persp-close">
-      <p><strong>Every answer is true. None is complete.</strong> Most advisors see the problem from one seat. We sit in each of them first, then connect what we find into one clear picture and one path forward.</p>
+    <div class="cta rv">
+      <a class="btn btn-ink" href="work-qollage.html">Read the Qollage story <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn-line" href="https://getqollage.com" rel="noopener">Try it at getqollage.com ↗</a>
     </div>
   </div>
 </section>
 
-<!-- APPROACH -->
-<section id="approach" class="dark" aria-labelledby="approachTitle">
+<!-- LABS -->
+<section id="labs" aria-labelledby="labsTitle">
   <div class="wrap">
-    <div class="approach-head">
-      <div>
-        <p class="eyebrow">How we work</p>
-        <h2 id="approachTitle" class="h2">Curiosity is the catalyst. Momentum is the result.</h2>
-      </div>
-      <p class="lede">Every engagement follows the same arc. We understand the situation, connect the relevant pieces, and shape a path forward you can act on.</p>
+    <p class="kicker rv"><b>Consumer</b> · Labs</p>
+    <h2 id="labsTitle" class="h2 rv">One idea, <em>every kind of media.</em></h2>
+    <p class="lede rv">Qollage proves the approach for TV and movies. In Labs, we’re exploring the same question for the rest of what people watch, hear, and read.</p>
+    <div class="labs-grid">
+      <article class="lab rv"><span class="glyph" style="background:#7D4A6B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span><span class="st">Exploring</span><h3>Music</h3><q>What fits this moment, not just my history?</q><p>Listening shaped by mood, place, and who’s in the room.</p></article>
+      <article class="lab rv"><span class="glyph" style="background:#3B8C88"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></svg></span><span class="st">Exploring</span><h3>Books</h3><q>What’s worth my next ten hours?</q><p>Picks that respect how long a book asks of you.</p></article>
+      <article class="lab rv"><span class="glyph" style="background:#2F6386"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></span><span class="st">Exploring</span><h3>News</h3><q>What matters to me today, without the noise?</q><p>A calmer daily briefing built around your interests.</p></article>
+      <article class="lab rv"><span class="glyph" style="background:#B04E0B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span class="st">Exploring</span><h3>Podcasts</h3><q>Which episode is worth this commute?</q><p>Episodes matched to your time and your taste.</p></article>
     </div>
-    <ol class="steps">
-      <li class="step">
-        <span class="step-dot">01</span>
-        <h3>Curiosity</h3>
-        <p class="verb">Explore broadly</p>
-        <p>Ask better questions and challenge the assumptions everyone has stopped seeing.</p>
-        <p class="ai-line"><span class="ai-dot" aria-hidden="true"></span><span class="sr-only">With AI: </span>AI widens the scan: more sources and more angles, in less time.</p>
-      </li>
-      <li class="step">
-        <span class="step-dot">02</span>
-        <h3>Discovery</h3>
-        <p class="verb">Uncover what matters</p>
-        <p>Separate signal from noise so the real problem and the real opportunity are clear.</p>
-        <p class="ai-line"><span class="ai-dot" aria-hidden="true"></span><span class="sr-only">With AI: </span>AI sifts the data. We judge what actually matters.</p>
-      </li>
-      <li class="step">
-        <span class="step-dot">03</span>
-        <h3>Connection</h3>
-        <p class="verb">Connect the pieces</p>
-        <p>Bring business, technology, commercial and design thinking into one view.</p>
-        <p class="ai-line"><span class="ai-dot" aria-hidden="true"></span><span class="sr-only">With AI: </span>AI surfaces patterns across sources. Perspective connects them.</p>
-      </li>
-      <li class="step">
-        <span class="step-dot">04</span>
-        <h3>Creation</h3>
-        <p class="verb">Shape a useful response</p>
-        <p>Turn insight into a strategy, a design, a product concept, or a practical plan.</p>
-        <p class="ai-line"><span class="ai-dot" aria-hidden="true"></span><span class="sr-only">With AI: </span>AI speeds drafts and prototypes. Craft shapes the final form.</p>
-      </li>
-      <li class="step">
-        <span class="step-dot">05</span>
-        <h3>Progress</h3>
-        <p class="verb">Move it into the world</p>
-        <p>Simplify, launch, and build the momentum that carries the work forward.</p>
-        <p class="ai-line"><span class="ai-dot" aria-hidden="true"></span><span class="sr-only">With AI: </span>AI and automation keep momentum going long after launch.</p>
-      </li>
+    <p class="labs-note rv">Labs projects are early explorations, not announced products.</p>
+  </div>
+</section>
+
+<!-- BUSINESS -->
+<section id="business" class="biz" aria-labelledby="bizTitle">
+  <div class="wrap">
+    <p class="kicker rv"><b>03</b> · Business software</p>
+    <h2 id="bizTitle" class="h2 rv">More tools. <em>Less work done.</em></h2>
+    <p class="lede rv">Work has the same problem as the living room: more options, more apps, and more information than anyone can sort through. The result is busywork, not progress.</p>
+    <div class="thesis-grid">
+      <div class="shift rv"><span class="n">Sprawl</span><h3>Work lives everywhere.</h3><p>Email, chat, documents, and systems of record each hold a piece of the picture. Nobody holds all of it.</p></div>
+      <div class="shift rv"><span class="n">Busywork</span><h3>Work about work.</h3><p>Status updates, copying between tools, and chasing approvals crowd out the work people were hired to do.</p></div>
+      <div class="shift rv"><span class="n">Drag</span><h3>Data everywhere. Clarity nowhere.</h3><p>Decisions wait on reports, and reports wait on people. Momentum leaks away in between.</p></div>
+    </div>
+    <div class="bet rv">
+      <div>
+        <p class="kicker"><b>Our bet</b></p>
+        <h3 style="margin-top:16px">A simple layer that sits <em>above</em> the tools.</h3>
+        <p>Pull what matters from the tools a team already uses. Show the one clear next step. Let AI handle the repetitive parts, so people can focus on judgement.</p>
+      </div>
+      <div class="layer" aria-hidden="true">
+        <div class="you"><small>Your team</small>One clear picture</div>
+        <div class="ar">↓</div>
+        <div class="mid biz-mid">ForgeCity tools<small>Focused, connected, simple</small></div>
+        <div class="ar">↓</div>
+        <div class="svc"><span>Email</span><span>Docs</span><span>Chat</span><span>CRM</span><span>Finance</span></div>
+      </div>
+    </div>
+    <p class="labs-note rv">Business software is in exploration. Products will be announced as they are ready.</p>
+  </div>
+</section>
+
+<!-- STUDIO PRINCIPLES -->
+<section id="design" aria-labelledby="studioTitle">
+  <div class="wrap">
+    <p class="kicker rv"><b>04</b> · How we design</p>
+    <h2 id="studioTitle" class="h2 rv">Complex underneath. <em>Effortless</em> on top.</h2>
+    <div class="principles">
+      <div class="pr rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3>Personal</h3><p>Built around one person’s taste, not the average viewer’s.</p></div>
+      <div class="pr rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Explainable</h3><p>Every pick comes with a reason you can understand.</p></div>
+      <div class="pr rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.3 2.1 2 3.5 2s2.5-.7 3.5-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-linecap="round" stroke-width="2.6"/></svg></span><h3>Delightful</h3><p>Small moments of joy that make a chore feel like play.</p></div>
+      <div class="pr rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span><h3>Simple</h3><p>One clear next step, instead of endless options.</p></div>
+      <div class="pr rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg></span><h3>AI inside</h3><p>AI does the heavy lifting. People decide what good looks like.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section style="padding-top:0" id="studio" aria-labelledby="procTitle">
+  <div class="wrap process">
+    <div>
+      <p class="kicker rv"><b>05</b> · The studio</p>
+      <h2 id="procTitle" class="h2 rv">Small studio. <em>Fast loops.</em></h2>
+      <p class="lede rv">ForgeCity is intentionally small. Design, build, and product sit at one table, so an idea can become something real people use, quickly.</p>
+      <div class="ai-note rv"><span class="ai-dot" aria-hidden="true"></span><p><b>Human-led, AI-enhanced.</b> AI speeds up research, prototypes, and the heavy lifting across huge amounts of content and data. Taste, judgement, and craft stay human.</p></div>
+    </div>
+    <ol class="loop">
+      <li class="rv"><span class="n">01</span><div><h3>Find the real need</h3><p>Sit in every seat: the viewer and the household, the employee and the manager, and whoever pays the bill.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>Design the simple answer</h3><p>Hide the complexity. Give one clear next step, with a reason.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>Build and ship</h3><p>Get a working product in front of real people early.</p></div></li>
+      <li class="rv"><span class="n">04</span><div><h3>Measure and refine</h3><p>Test picks against people’s own judgement, then raise the bar.</p></div></li>
     </ol>
-
-    <div class="ai-principles" aria-labelledby="aiTitle">
-      <div class="ai-head">
-        <p class="ai-kicker"><span class="ai-dot" aria-hidden="true"></span>How we use AI</p>
-        <h3 id="aiTitle">Human-led. AI-enhanced.</h3>
-        <p>AI runs through every step of our work. It is never the point of it. We use it the way a craftsperson uses a better tool: to do more of what matters, with more care.</p>
-      </div>
-      <div class="ai-cols">
-        <div>
-          <h4>Additive, not a replacement</h4>
-          <p>AI widens the search, speeds the work, and takes on the repetitive parts. It adds capacity to your people instead of standing in for them.</p>
-        </div>
-        <div>
-          <h4>Identity in focus</h4>
-          <p>Generic AI makes every company sound the same. We use it to sharpen what is distinctly yours: your voice, your customers, your edge.</p>
-        </div>
-        <div>
-          <h4>Judgment stays human</h4>
-          <p>AI suggests. People decide. Every output is weighed against experience, context, and what is right for your business.</p>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
-<!-- CAPABILITIES -->
-<section id="capabilities" aria-labelledby="capTitle">
+<!-- ADVISORY STRIP -->
+<section class="adv-strip" aria-label="ForgeCity Advisory">
   <div class="wrap">
-    <p class="eyebrow">Capabilities</p>
-    <h2 id="capTitle" class="h2">Five connected disciplines. One integrated view.</h2>
-    <p class="lede">Most firms treat these as separate services handled by separate people. We work across them, because the best answers usually sit where they meet.</p>
-
-    <div class="cap-list">
-      <article class="cap">
-        <span class="cap-num">01</span>
-        <div>
-          <h3>Strategy &amp; Advisory</h3>
-          <p class="practice">ForgeCity Advisory</p>
-        </div>
-        <div class="scope">
-          <p class="cap-label">Scope</p>
-          <div class="chips">
-            <span class="chip">Business &amp; commercial strategy</span>
-            <span class="chip">Executive &amp; founder advisory</span>
-            <span class="chip">Growth &amp; transformation</span>
-            <span class="chip">Problem framing</span>
-            <span class="chip">Strategic planning</span>
-            <span class="chip">Decision support</span>
-            <span class="chip ai">AI strategy &amp; adoption</span>
-          </div>
-        </div>
-        <div class="out">
-          <p class="cap-label">You leave with</p>
-          <ul class="outcomes">
-            <li>A clear statement of the problem worth solving</li>
-            <li>A focused plan with priorities and trade-offs made explicit</li>
-            <li>A trusted sounding board for the decisions that follow</li>
-            <li>Decision rights and rhythms that let good ideas move</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="cap">
-        <span class="cap-num">02</span>
-        <div>
-          <h3>Technology &amp; Product</h3>
-          <p class="practice">ForgeCity Advisory · Designs</p>
-        </div>
-        <div class="scope">
-          <p class="cap-label">Scope</p>
-          <div class="chips">
-            <span class="chip">Technology &amp; software advisory</span>
-            <span class="chip">Product strategy</span>
-            <span class="chip">Product concept development</span>
-            <span class="chip">Software &amp; app concepts</span>
-            <span class="chip">Product-market &amp; experience thinking</span>
-            <span class="chip ai">AI-enabled products &amp; workflows</span>
-          </div>
-        </div>
-        <div class="out">
-          <p class="cap-label">You leave with</p>
-          <ul class="outcomes">
-            <li>Product direction tied to a real customer and a real market</li>
-            <li>Defined concepts ready to design, test, or build</li>
-            <li>Sharper calls on build, buy, and sequence</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="cap">
-        <span class="cap-num">03</span>
-        <div>
-          <h3>Commercial Strategy</h3>
-          <p class="practice">ForgeCity Advisory</p>
-        </div>
-        <div class="scope">
-          <p class="cap-label">Scope</p>
-          <div class="chips">
-            <span class="chip">Pricing &amp; packaging</span>
-            <span class="chip">Positioning</span>
-            <span class="chip">Value proposition</span>
-            <span class="chip">Go-to-market strategy</span>
-            <span class="chip">Sales &amp; revenue strategy</span>
-            <span class="chip">Commercial model design</span>
-            <span class="chip ai">AI in the sales &amp; revenue motion</span>
-          </div>
-        </div>
-        <div class="out">
-          <p class="cap-label">You leave with</p>
-          <ul class="outcomes">
-            <li>Positioning that makes your difference easy to see</li>
-            <li>Pricing and packaging that match how customers buy</li>
-            <li>A go-to-market motion your team can run</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="cap">
-        <span class="cap-num">04</span>
-        <div>
-          <h3>Design &amp; Experience</h3>
-          <p class="practice">ForgeCity Designs</p>
-        </div>
-        <div class="scope">
-          <p class="cap-label">Scope</p>
-          <div class="chips">
-            <span class="chip">Brand &amp; communication concepts</span>
-            <span class="chip">Creative direction</span>
-            <span class="chip">Service &amp; customer experience</span>
-            <span class="chip">UX/UI direction</span>
-            <span class="chip">Design-led problem solving</span>
-            <span class="chip ai">AI-assisted creative exploration</span>
-          </div>
-        </div>
-        <div class="out">
-          <p class="cap-label">You leave with</p>
-          <ul class="outcomes">
-            <li>A brand and message that say what you mean</li>
-            <li>Experiences shaped around how people actually work</li>
-            <li>Design direction your builders can execute</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="cap">
-        <span class="cap-num">05</span>
-        <div>
-          <h3>Innovation &amp; Creation</h3>
-          <p class="practice">ForgeCity Innovation</p>
-        </div>
-        <div class="scope">
-          <p class="cap-label">Scope</p>
-          <div class="chips">
-            <span class="chip">Idea exploration</span>
-            <span class="chip">Opportunity discovery</span>
-            <span class="chip">Concept development</span>
-            <span class="chip">Prototyping</span>
-            <span class="chip">Connecting disciplines</span>
-            <span class="chip">Practical initiatives</span>
-            <span class="chip ai">Rapid AI prototyping</span>
-          </div>
-        </div>
-        <div class="out">
-          <p class="cap-label">You leave with</p>
-          <ul class="outcomes">
-            <li>A short list of opportunities worth pursuing</li>
-            <li>Working prototypes that make ideas tangible</li>
-            <li>An initiative with an owner and a next step</li>
-            <li>A shorter path from idea to launch, while the idea still matters</li>
-          </ul>
-        </div>
-      </article>
-    </div>
-
-    <p class="thread-note"><svg viewBox="0 0 528 422" width="40" aria-hidden="true" style="flex:none;margin-top:4px"><use href="#mono"/></svg><span><strong>The common thread is synthesis.</strong> Whatever the starting point, the work is the same: understand the situation, connect the relevant pieces, and shape a path forward. <span class="ai-key"><span class="ai-dot" aria-hidden="true"></span>marks where AI is layered in to add speed and depth.</span></span></p>
-  </div>
-</section>
-
-<!-- AUDIENCES -->
-<section id="clients" class="dark" aria-labelledby="audTitle">
-  <div class="wrap">
-    <p class="eyebrow">Who we help</p>
-    <h2 id="audTitle" class="h2">Built for teams facing an important next step.</h2>
-    <p class="lede">We work best with people who are close to a decision, a change, or an opportunity, and want a partner who will think it through with them.</p>
-    <div class="aud-grid">
-      <div class="aud">
-        <h3>Technology, SaaS &amp; software companies</h3>
-        <p>Sharper positioning, clearer product direction, and pricing, packaging, and go-to-market thinking that fit together.</p>
-        <span class="focus">Positioning · Product · Pricing · GTM</span>
-      </div>
-      <div class="aud">
-        <h3>Small and mid-sized businesses</h3>
-        <p>Experienced strategic perspective, practical problem-solving, and creative capability, without building a large internal team.</p>
-        <span class="focus">Strategy · Problem-solving · Creative</span>
-      </div>
-      <div class="aud">
-        <h3>CEOs, founders &amp; executive leaders</h3>
-        <p>An objective thinking partner for growth, change, complexity, or a new opportunity.</p>
-        <span class="focus">Advisory · Decisions · Transformation</span>
-      </div>
-      <div class="aud">
-        <h3>Teams &amp; creators</h3>
-        <p>Help connecting disparate ideas and turning them into a product, an experience, or a plan you can act on.</p>
-        <span class="focus">Concepts · Prototypes · Plans</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VELOCITY -->
-<section id="velocity" class="dark velocity" aria-labelledby="velTitle">
-  <div class="wrap">
-    <div class="vel-grid">
-      <div>
-        <p class="eyebrow"><span>Velo<span class="vel-city">city</span></span></p>
-        <h2 id="velTitle" class="h2">Good ideas have a shelf life.</h2>
-        <p class="lede">Markets, customers, and culture now move faster than the systems most organizations use to make decisions. The idea is rarely the problem. The time it takes to act on it usually is. That’s why we treat speed as part of the craft, not a shortcut around it.</p>
-      </div>
-      <figure class="halflife" aria-labelledby="hlCap">
-        <svg viewBox="0 0 520 300" role="img" aria-labelledby="hlTitle">
-          <title id="hlTitle">Illustration: an idea’s relevance falls over time. Acting early captures it while relevance is high; acting after long approval rounds arrives when most of it is gone.</title>
-          <defs>
-            <linearGradient id="hlFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F07A1A" stop-opacity=".28"/><stop offset="1" stop-color="#F07A1A" stop-opacity="0"/></linearGradient>
-          </defs>
-          <g stroke="rgba(255,255,255,.08)" stroke-width="1"><line x1="48" y1="40" x2="500" y2="40"/><line x1="48" y1="110" x2="500" y2="110"/><line x1="48" y1="180" x2="500" y2="180"/></g>
-          <line x1="48" y1="250" x2="500" y2="250" stroke="rgba(255,255,255,.3)"/>
-          <line x1="48" y1="30" x2="48" y2="250" stroke="rgba(255,255,255,.3)"/>
-          <path d="M48 44 C 120 52, 170 120, 230 172 S 380 238, 500 244 L500 250 L48 250 Z" fill="url(#hlFill)"/>
-          <path d="M48 44 C 120 52, 170 120, 230 172 S 380 238, 500 244" fill="none" stroke="#F07A1A" stroke-width="3" stroke-linecap="round"/>
-          <line x1="118" y1="56" x2="118" y2="250" stroke="#E9EEF2" stroke-dasharray="3 5"/>
-          <circle cx="118" cy="56" r="7" fill="#F07A1A" stroke="#0A1E31" stroke-width="3"/>
-          <text x="130" y="44" class="hl-lab hl-on">Act while it matters</text>
-          <line x1="400" y1="236" x2="400" y2="250" stroke="#9FB2C3" stroke-dasharray="3 5"/>
-          <circle cx="400" cy="234" r="6" fill="#0A1E31" stroke="#9FB2C3" stroke-width="2.5"/>
-          <text x="500" y="192" class="hl-lab" text-anchor="end">After the usual</text><text x="500" y="210" class="hl-lab" text-anchor="end">approval rounds</text>
-          <text x="48" y="276" class="hl-axis">Idea</text>
-          <text x="500" y="276" class="hl-axis" text-anchor="end">Time →</text>
-          <text x="40" y="36" class="hl-axis" text-anchor="end" transform="rotate(-90 40 36)">Relevance</text>
-        </svg>
-        <figcaption id="hlCap">Illustrative. Every idea’s window is different. The shape rarely is.</figcaption>
-      </figure>
-    </div>
-
-    <div class="vel-moves">
-      <div>
-        <span class="n">01</span>
-        <h3>Close the idea-to-action gap</h3>
-        <p>We treat the stretch between a good idea and its launch as part of the problem to solve, not an afterthought once the strategy is done.</p>
-      </div>
-      <div>
-        <span class="n">02</span>
-        <h3>Fewer layers, clearer calls</h3>
-        <p>Small, empowered teams and clear decision rights, so strong work doesn’t sit in a queue waiting for one more round of sign-off.</p>
-      </div>
-      <div>
-        <span class="n">03</span>
-        <h3>One shared source of truth</h3>
-        <p><span class="ai-dot" aria-hidden="true"></span> AI-assisted workspaces that hold your context, voice, and guardrails, so new people get up to speed fast and everything stays on brand.</p>
-      </div>
-      <div>
-        <span class="n">04</span>
-        <h3>Flex the runway</h3>
-        <p>Not every idea needs the same timeline. We set up operating models that run big initiatives and fast-moving moments side by side.</p>
-      </div>
-    </div>
-
-    <p class="vel-close"><strong>We don’t trade quality for speed. We design for both.</strong> The question we help every client answer: can your organization act on its best ideas while they still matter?</p>
-  </div>
-</section>
-
-<!-- WORK -->
-<section id="work" aria-labelledby="workTitle">
-  <div class="wrap">
-    <p class="eyebrow">Featured work</p>
-    <h2 id="workTitle" class="h2">Our approach, made tangible.</h2>
-    <a class="work-feature" href="work-qollage.html">
-      <div class="wf-art">
-        <img class="wf-icon" src="work/qollage-app-icon.webp" alt="Qollage app icon" width="512" height="512" loading="lazy">
-      </div>
-      <div class="wf-text">
-        <span class="wf-tag">Case study · A ForgeCity product</span>
-        <h3>Qollage</h3>
-        <p class="wf-sub">Your personal Media &amp; Entertainment assistant.</p>
-        <p>Streaming offers endless options and people have limited time. Qollage distills thousands of shows and movies into the few that fit your taste, your household, and the services you already pay for.</p>
-        <ul class="wf-points">
-          <li>A taste engine with picks that explain themselves</li>
-          <li>An AI look-alike engine that matches how a show feels</li>
-          <li>A value check that finds unused subscriptions, worth about $104 a year</li>
-        </ul>
-        <span class="wf-link">Read the case study <span class="arrow" aria-hidden="true">→</span></span>
-      </div>
+    <a class="rv" href="advisory.html">
+      <span class="adv-badge"><b>FORGE<span>CITY</span></b> Advisory</span>
+      <div><h3>A small practice for software companies.</h3><p>Help with go-to-market, audience reach, value proposition, and pricing, a few engagements at a time.</p></div>
+      <span class="go">Learn more <span class="arrow" aria-hidden="true">→</span></span>
     </a>
   </div>
 </section>
 
-<!-- WHY -->
-<section aria-labelledby="whyTitle">
-  <div class="wrap why">
+<!-- INVESTORS -->
+<section class="investors" id="investors" aria-labelledby="invTitle">
+  <div class="wrap inv-grid">
     <div>
-      <p class="eyebrow">Why ForgeCity</p>
-      <h2 id="whyTitle" class="h2">Integrated, hands-on, and independent.</h2>
-      <p class="lede">A forge brings raw materials together and works them into something stronger. A city is where ideas, disciplines, and people meet. That is the work.</p>
-      <dl class="compare">
-        <div class="compare-row"><dt>Narrow specialists</dt><dd>Go deep on one discipline and hand off the rest.</dd></div>
-        <div class="compare-row"><dt>Large firms</dt><dd>Bring scale, process, and layers between you and the thinking.</dd></div>
-        <div class="compare-row us"><dt>ForgeCity</dt><dd>Connects strategy, technology, commercial, and design in one senior, hands-on view, with AI layered in where it adds speed and depth.</dd></div>
-      </dl>
+      <p class="kicker rv"><b>06</b> · For investors</p>
+      <h2 id="invTitle" class="h2 rv">Software that makes the complicated simple.</h2>
+      <p class="lede rv">ForgeCity is a founder-led studio with two arms, a live first product, and a repeatable approach to design. We’re glad to share more with investors who see the same opportunity.</p>
+      <div class="cta rv">
+        <a class="btn btn-forge" href="mailto:contact@forgecity.org?subject=Investor%20brief%20request">Request the investor brief <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="work-qollage.html#plan">See Qollage’s roadmap</a>
+      </div>
+      <p class="inv-fine rv">Nothing on this site is an offer to sell or a request to buy securities.</p>
     </div>
-    <ul class="pillars">
-      <li class="pillar"><h3>See <span>differently.</span></h3><p>Curiosity reveals what is overlooked and challenges assumptions.</p></li>
-      <li class="pillar"><h3>Understand <span>clearly.</span></h3><p>We make complexity coherent and identify what matters.</p></li>
-      <li class="pillar"><h3>Connect <span>intelligently.</span></h3><p>The right ideas, disciplines, and perspectives are brought together.</p></li>
-      <li class="pillar"><h3>Create <span>purposefully.</span></h3><p>Insight becomes a strategy, design, product, or practical solution.</p></li>
-      <li class="pillar"><h3>Move <span>forward.</span></h3><p>The result is more simplicity, authenticity, harmony, and momentum.</p></li>
+    <ul class="inv-list">
+      <li class="rv"><span class="k">Problem</span><p>Too much content at home and too many tools at work, with nothing making either simple.</p></li>
+      <li class="rv"><span class="k">Product</span><p>Consumer: Qollage, live on the web at v5.0, with iPhone and Android apps next. Business: in exploration.</p></li>
+      <li class="rv"><span class="k">Model</span><p>Subscription software. Qollage has a free core and paid tiers: Pro today, Patron coming.</p></li>
+      <li class="rv"><span class="k">Edge</span><p>A taste engine and look-alike matching built to carry across media, and one design approach for both arms.</p></li>
+      <li class="rv"><span class="k">Next</span><p>Qollage’s app-store launch, the first consumer Labs concept, and the first business tool.</p></li>
     </ul>
   </div>
 </section>
 
-<!-- PRACTICES -->
-<section id="practices" style="padding-top:0" aria-labelledby="pracTitle">
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="aboutTitle">
   <div class="wrap">
-    <p class="eyebrow">Practices</p>
-    <h2 id="pracTitle" class="h2">One company. Focused practices.</h2>
-    <p class="lede">ForgeCity is the home for all of our work. Each practice gives a clear name to a specific kind of engagement. Flip a card to see where each one fits.</p>
-    <div class="practices">
-      <div class="flip" tabindex="0" role="button" aria-pressed="false" aria-label="ForgeCity Advisory: flip to see an example">
-        <div class="flip-inner">
-          <div class="practice-card face front">
-            <p class="pname"><b>FORGECITY</b><span>Advisory</span></p>
-            <p>Strategy, consulting, and executive and commercial advisory.</p>
-            <div class="card-foot"><span class="status">Now engaging</span><span class="flip-hint" aria-hidden="true">Flip <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-          <div class="practice-card face back" aria-hidden="true">
-            <p class="back-label">Sounds like</p>
-            <q>We’re struggling with our leadership identity and how to spur on the next wave of growth.</q>
-            <p class="back-label how">How Advisory helps</p>
-            <p class="how-text">We sit in each seat of your organization, bring your identity as a leadership team into focus, and shape a growth plan your people can rally behind.</p>
-            <div class="card-foot back-foot"><span class="flip-hint" aria-hidden="true">Flip back <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-        </div>
-      </div>
-      <div class="flip" tabindex="0" role="button" aria-pressed="false" aria-label="ForgeCity Designs: flip to see an example">
-        <div class="flip-inner">
-          <div class="practice-card face front">
-            <p class="pname"><b>FORGECITY</b><span>Designs</span></p>
-            <p>Creative design, digital experiences, apps, and product design.</p>
-            <div class="card-foot"><span class="status">Now engaging</span><span class="flip-hint" aria-hidden="true">Flip <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-          <div class="practice-card face back" aria-hidden="true">
-            <p class="back-label">Sounds like</p>
-            <q>We have a great idea, but we’re not sure how to turn it into action that captures the right audience.</q>
-            <p class="back-label how">How Designs helps</p>
-            <p class="how-text">We define who it’s for, shape the message and experience around them, and turn the idea into a brand, product, or campaign ready to launch.</p>
-            <div class="card-foot back-foot"><span class="flip-hint" aria-hidden="true">Flip back <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-        </div>
-      </div>
-      <div class="flip" tabindex="0" role="button" aria-pressed="false" aria-label="ForgeCity Innovation: flip to see an example">
-        <div class="flip-inner">
-          <div class="practice-card face front">
-            <p class="pname"><b>FORGECITY</b><span>Innovation</span></p>
-            <p>Opportunity exploration, product development, and innovation initiatives.</p>
-            <div class="card-foot"><span class="status">Now engaging</span><span class="flip-hint" aria-hidden="true">Flip <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-          <div class="practice-card face back" aria-hidden="true">
-            <p class="back-label">Sounds like</p>
-            <q>We have a team ready to build and the knowledge to do it. We need a catalyst.</q>
-            <p class="back-label how">How Innovation helps</p>
-            <p class="how-text">We bring the spark and the structure: a sharp focus, a fast first prototype, and the momentum that turns capability into progress.</p>
-            <div class="card-foot back-foot"><span class="flip-hint" aria-hidden="true">Flip back <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-        </div>
-      </div>
-      <div class="flip future" tabindex="0" role="button" aria-pressed="false" aria-label="ForgeCity Labs: flip to see an example">
-        <div class="flip-inner">
-          <div class="practice-card face front">
-            <p class="pname"><b>FORGECITY</b><span>Labs</span></p>
-            <p>A home for experiments, prototypes, tools, and emerging ventures.</p>
-            <div class="card-foot"><span class="status">Select projects</span><span class="flip-hint" aria-hidden="true">Flip <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-          <div class="practice-card face back" aria-hidden="true">
-            <p class="back-label">Sounds like</p>
-            <q>We need help shaping a dream into reality, and we’re at square one.</q>
-            <p class="back-label how">How Labs helps</p>
-            <p class="how-text">We start from a blank page with you, test the idea quickly, and build it into something real, the way we built Qollage.</p>
-            <div class="card-foot back-foot"><span class="flip-hint" aria-hidden="true">Flip back <svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 5.5A5.5 5.5 0 0 0 3.2 4M3 10.5A5.5 5.5 0 0 0 12.8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 1.5V4.5H6M13 14.5V11.5H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="endorse">
-      <span>Our own products carry their own names and a simple mark of where they came from.</span>
-      <span class="badge"><svg viewBox="0 0 528 422" aria-hidden="true"><use href="#mono"/></svg>A ForgeCity product</span>
-      <span class="badge"><svg viewBox="0 0 528 422" aria-hidden="true"><use href="#mono"/></svg>Designed &amp; built by ForgeCity</span>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT TEASER -->
-<section id="founder" class="dark" aria-labelledby="founderTitle">
-  <div class="wrap founder">
-    <a class="founder-mark" href="about.html" aria-label="About ForgeCity">
-      <svg viewBox="0 0 528 422" style="--mono-f:#E9EEF2" aria-hidden="true"><use href="#mono"/></svg>
-    </a>
     <div>
-      <p class="eyebrow">About</p>
-      <h2 id="founderTitle" class="h2">A boutique partner, built in Dallas.</h2>
-      <blockquote>“We help you see what you haven’t seen, understand what you haven’t understood, and <span>shape what comes next.</span>”</blockquote>
-      <div class="bio">
-        <p>Founded in 2026, ForgeCity is an independent strategy, design, and innovation company. Every engagement is founder-led and hands-on, with trusted specialists brought in only when the work calls for them. Our first major project is Qollage.</p>
-      </div>
-      <p class="sig">ForgeCity LLC <span>· Dallas, Texas · Founded 2026</span></p>
-      <a class="btn btn-ghost" href="about.html" style="margin-top:24px">More about ForgeCity <span class="arrow" aria-hidden="true">→</span></a>
+      <p class="kicker rv"><b>07</b> · About</p>
+      <h2 id="aboutTitle" class="h2 rv">Where ideas are <em>forged</em> into products.</h2>
+      <p class="small rv">ForgeCity was founded and is owned by Jasien Swords. The name joins two ideas: the forge, where raw material is shaped into something useful, and the city, a place built for people to enjoy.</p>
     </div>
-  </div>
-</section>
-
-<!-- CTA BAND -->
-<section class="band" aria-label="Call to action">
-  <div class="wrap">
-    <h2>Have something complex in front of you?</h2>
-    <a class="btn" href="#contact">Let’s shape what’s next <span class="arrow" aria-hidden="true">→</span></a>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" aria-labelledby="contactTitle">
-  <div class="wrap contact">
-    <div>
-      <p class="eyebrow">Contact</p>
-      <h2 id="contactTitle" class="h2">Start a conversation.</h2>
-      <p class="lede">Tell us a little about what you’re working on. A short note is plenty. We read every message and reply personally.</p>
-      <dl class="contact-points">
-        <div><dt>New work</dt><dd><a href="mailto:contact@forgecity.org">contact@forgecity.org</a></dd></div>
-        <div><dt>Clients</dt><dd><a href="mailto:support@forgecity.org">support@forgecity.org</a></dd></div>
-        <div><dt>Based in</dt><dd>Dallas, Texas, working with clients across the U.S.</dd></div>
-        <div><dt>First step</dt><dd>A 30-minute call to understand the situation. No pitch deck required.</dd></div>
-      </dl>
-    </div>
-
-    <form class="form" id="contactForm" novalidate>
-      <div class="fields" style="display:grid;gap:20px">
-        <div class="row2">
-          <div class="field">
-            <label for="cf-name">Name</label>
-            <input id="cf-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="cf-email">Email</label>
-            <input id="cf-email" name="email" type="email" autocomplete="email" required>
-          </div>
-        </div>
-        <div class="row2">
-          <div class="field">
-            <label for="cf-org">Organization <span class="opt">(optional)</span></label>
-            <input id="cf-org" name="organization" autocomplete="organization">
-          </div>
-          <div class="field">
-            <label for="cf-role">Your role <span class="opt">(optional)</span></label>
-            <input id="cf-role" name="role" autocomplete="organization-title">
-          </div>
-        </div>
-        <fieldset class="field" style="border:0;padding:0;margin:0">
-          <legend style="font-size:14px;font-weight:600;margin-bottom:8px">What’s this about? <span class="opt" style="font-weight:400;color:var(--muted)">(choose any)</span></legend>
-          <div class="chips-select">
-            <input type="checkbox" id="t1" name="topic" value="Strategy & Advisory"><label for="t1">Strategy &amp; Advisory</label>
-            <input type="checkbox" id="t2" name="topic" value="Technology & Product"><label for="t2">Technology &amp; Product</label>
-            <input type="checkbox" id="t3" name="topic" value="Commercial Strategy"><label for="t3">Commercial Strategy</label>
-            <input type="checkbox" id="t4" name="topic" value="Design & Experience"><label for="t4">Design &amp; Experience</label>
-            <input type="checkbox" id="t5" name="topic" value="Innovation & Creation"><label for="t5">Innovation &amp; Creation</label>
-            <input type="checkbox" id="t6" name="topic" value="Not sure yet"><label for="t6">Not sure yet</label>
-          </div>
-        </fieldset>
-        <div class="field">
-          <label for="cf-msg">What are you working on?</label>
-          <textarea id="cf-msg" name="message" required placeholder="The situation, the decision in front of you, or the idea you want to shape."></textarea>
-        </div>
-        <p class="error" id="cf-error" role="alert"></p>
-        <div class="form-foot">
-          <small>We use your details only to reply to you.</small>
-          <button class="btn btn-primary" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
-        </div>
-      </div>
-
-      <div class="sent" aria-live="polite">
-        <h3 id="sentTitle">Your message is ready.</h3>
-        <p id="sentText">Send it to contact@forgecity.org from your email app, or copy it below.</p>
-        <pre id="sentBody"></pre>
-        <div class="actions">
-          <a class="btn btn-dark" id="sentMail" href="mailto:contact@forgecity.org">Open in email</a>
-          <button class="btn btn-line" type="button" id="sentCopy">Copy message</button>
-          <button class="btn btn-line" type="button" id="sentBack">Edit</button>
-        </div>
-      </div>
-    </form>
+    <dl class="facts rv">
+      <div><dt>Founded</dt><dd>2026</dd></div>
+      <div><dt>Based in</dt><dd>Dallas, Texas</dd></div>
+      <div><dt>Arms</dt><dd>Consumer · Business</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -753,160 +316,43 @@
 
 <footer>
   <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="#top" aria-label="ForgeCity home" style="color:var(--on-navy)">
-          <svg viewBox="0 0 528 422" style="--mono-f:#E9EEF2;width:34px" aria-hidden="true"><use href="#mono"/></svg>
-          <span class="wordmark"><b>FORGE</b><span>CITY</span></span>
-        </a>
-        <p>Independent strategy, design, and innovation. Turn complexity into simplicity. Forge what’s next.</p>
-      </div>
-      <div>
-        <h4>Capabilities</h4>
-        <ul>
-          <li><a href="#capabilities">Strategy &amp; Advisory</a></li>
-          <li><a href="#capabilities">Technology &amp; Product</a></li>
-          <li><a href="#capabilities">Commercial Strategy</a></li>
-          <li><a href="#capabilities">Design &amp; Experience</a></li>
-          <li><a href="#capabilities">Innovation &amp; Creation</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#approach">Approach</a></li>
-          <li><a href="#clients">Who we help</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="work-qollage.html">Qollage case study</a></li>
-          <li><a href="#practices">Practices</a></li>
-          <li><a href="about.html">About ForgeCity</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:contact@forgecity.org">contact@forgecity.org</a></li>
-          <li><a href="mailto:support@forgecity.org">support@forgecity.org</a></li>
-          <li><a href="#contact">Start a conversation</a></li>
-          <li>Dallas, Texas</li>
-        </ul>
+    <div class="foot">
+      <a class="brand" href="#top" aria-label="ForgeCity home"><svg viewBox="0 0 528 422" aria-hidden="true"><use href="#mono"/></svg><span class="wordmark">FORGE<span>CITY</span></span></a>
+      <div class="foot-cols">
+        <div><h4>Studio</h4><ul><li><a href="#build">What we build</a></li><li><a href="#design">How we design</a></li><li><a href="#studio">The studio</a></li><li><a href="#about">About</a></li><li><a href="advisory.html">ForgeCity Advisory</a></li></ul></div>
+        <div><h4>Work</h4><ul><li><a href="#consumer">Consumer software</a></li><li><a href="#business">Business software</a></li><li><a href="work-qollage.html">Qollage story</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="mailto:contact@forgecity.org">contact@forgecity.org</a></li><li><a href="mailto:support@forgecity.org">support@forgecity.org</a></li><li><a href="#investors">Investors</a></li></ul></div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© <span id="yr">2026</span> ForgeCity LLC. All rights reserved.</span>
-      <span>Designed &amp; built by ForgeCity · forgecity.org</span>
-    </div>
+    <div class="fine"><span>© 2026 ForgeCity LLC · Dallas, Texas</span><span>Qollage is a ForgeCity product.</span></div>
   </div>
 </footer>
 
 <script>
 (function(){
-  // When hosting on forgecity.org, paste a form endpoint here (e.g. Formspree, Basin, or Netlify Forms)
-  // to deliver submissions straight to your inbox. Left empty, the form prepares an email instead.
-  var FORM_ENDPOINT = "";
-  var TO = "contact@forgecity.org";
-
-  try{ document.getElementById('yr').textContent = new Date().getFullYear(); }catch(e){}
-
-  // Mobile menu
-  var toggle = document.getElementById('menuToggle'), nav = document.getElementById('siteNav');
-  toggle.addEventListener('click', function(){
-    var open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open);
-    toggle.textContent = open ? 'Close' : 'Menu';
-  });
-  nav.addEventListener('click', function(e){
-    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); toggle.textContent = 'Menu'; }
-  });
-
-  // Reduced motion: stop the converging pulses
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var p = document.getElementById('pulses'); if(p) p.remove();
-  }
-
-  // Hero word rotator: simpli|city, authenti|city, capa|city, velo|city
-  (function(){
-    var win=document.getElementById('stemWindow'), list=document.getElementById('stems');
-    if(!win||!list) return;
-    var items=list.children, i=0, n=items.length;
-    function size(){ win.style.width = items[i].getBoundingClientRect().width + 'px'; }
-    function go(k){ i=k; list.style.transform='translateY(' + (-i * 100 / n) + '%)'; size(); }
-    if(document.fonts && document.fonts.ready){ document.fonts.ready.then(size); }
-    if(window.ResizeObserver){ try{ new ResizeObserver(size).observe(list); }catch(e){} }
-    if(document.fonts && document.fonts.addEventListener){ document.fonts.addEventListener('loadingdone', size); }
-    window.addEventListener('resize', size);
-    go(0);
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    win.classList.add('anim');
-    setInterval(function(){ if(!document.hidden) go((i+1)%n); }, 2600);
-  })();
-
-  // Practice flip cards
-  Array.prototype.forEach.call(document.querySelectorAll('.flip'), function(card){
-    function toggle(){
-      var on = card.classList.toggle('flipped');
-      card.setAttribute('aria-pressed', on);
-      card.querySelector('.front').setAttribute('aria-hidden', on);
-      card.querySelector('.back').setAttribute('aria-hidden', !on);
-    }
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
-  });
-
-  // Contact form
-  var form = document.getElementById('contactForm');
-  var err = document.getElementById('cf-error');
-  function val(id){ return document.getElementById(id).value.trim(); }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    err.textContent = '';
-    var name = val('cf-name'), email = val('cf-email'), msg = val('cf-msg');
-    if(!name){ err.textContent = 'Please add your name.'; document.getElementById('cf-name').focus(); return; }
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ err.textContent = 'Please enter a valid email address so we can reply.'; document.getElementById('cf-email').focus(); return; }
-    if(!msg){ err.textContent = 'Tell us a little about what you’re working on.'; document.getElementById('cf-msg').focus(); return; }
-
-    var topics = Array.prototype.map.call(form.querySelectorAll('input[name="topic"]:checked'), function(i){ return i.value; });
-    var org = val('cf-org'), role = val('cf-role');
-    var subject = 'ForgeCity inquiry from ' + name + (org ? ' (' + org + ')' : '');
-    var body = 'Name: ' + name + '\nEmail: ' + email +
-      (org ? '\nOrganization: ' + org : '') + (role ? '\nRole: ' + role : '') +
-      (topics.length ? '\nTopics: ' + topics.join(', ') : '') + '\n\n' + msg;
-
-    function showPrepared(){
-      document.getElementById('sentTitle').textContent = 'Your message is ready, ' + name.split(' ')[0] + '.';
-      document.getElementById('sentText').textContent = 'Send it to ' + TO + ' from your email app, or copy it below.';
-      document.getElementById('sentBody').textContent = 'To: ' + TO + '\nSubject: ' + subject + '\n\n' + body;
-      document.getElementById('sentMail').href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      document.getElementById('sentMail').style.display = '';
-      form.classList.add('done');
-    }
-
-    if(FORM_ENDPOINT){
-      fetch(FORM_ENDPOINT, {method:'POST', headers:{'Accept':'application/json','Content-Type':'application/json'},
-        body: JSON.stringify({name:name, email:email, organization:org, role:role, topics:topics.join(', '), message:msg, _subject:subject})})
-      .then(function(r){
-        if(!r.ok) throw new Error();
-        document.getElementById('sentTitle').textContent = 'Thank you, ' + name.split(' ')[0] + '.';
-        document.getElementById('sentText').textContent = 'Your message reached us. We’ll reply to ' + email + ' personally.';
-        document.getElementById('sentBody').textContent = body;
-        document.getElementById('sentMail').style.display = 'none';
-        form.classList.add('done');
-      })
-      .catch(showPrepared);
-    } else {
-      showPrepared();
-    }
-  });
-
-  document.getElementById('sentBack').addEventListener('click', function(){ form.classList.remove('done'); document.getElementById('cf-msg').focus(); });
-  document.getElementById('sentCopy').addEventListener('click', function(){
-    var btn = this, text = document.getElementById('sentBody').textContent;
-    try{
-      navigator.clipboard.writeText(text).then(function(){ btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = 'Copy message'; }, 1800); },
-        function(){ btn.textContent = 'Select the text above to copy'; });
-    }catch(e){ btn.textContent = 'Select the text above to copy'; }
-  });
+  var b=document.getElementById('menuBtn'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
+  var h=document.getElementById('hdr');
+  function sc(){h.classList.toggle('scrolled',window.scrollY>8);} window.addEventListener('scroll',sc,{passive:true}); sc();
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else { els.forEach(function(el){el.classList.add('in');}); }
+  var win=document.getElementById('stemWindow'),list=document.getElementById('stems');
+  if(!win||!list) return;
+  var items=list.children,i=0,k=items.length;
+  function size(){win.style.width=items[i].getBoundingClientRect().width+'px';}
+  function go(x){i=x;list.style.transform='translateY('+(-i*100/k)+'%)';size();}
+  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(size);}
+  if(document.fonts&&document.fonts.addEventListener){document.fonts.addEventListener('loadingdone',size);}
+  if(window.ResizeObserver){try{new ResizeObserver(size).observe(list);}catch(e){}}
+  window.addEventListener('resize',size);
+  go(0);
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  win.classList.add('anim');
+  setInterval(function(){if(!document.hidden) go((i+1)%k);},2600);
 })();
 </script>
 </body>
