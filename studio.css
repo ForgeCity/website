@@ -163,6 +163,8 @@ section{padding:clamp(88px,12vw,160px) 0}
 .product .also{margin-top:10px;font-size:15px;color:var(--q-muted)}
 .product h2,.product .tag{font-family:"Inter Variable",Inter,var(--font-display)}
 .product h2{font-stretch:normal;font-weight:800}
+.product h2.wm{line-height:0}
+.product h2.wm img{width:min(100%,560px);height:auto}
 .product .tag{color:var(--q-teal)}
 .proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
 .proof div{background:var(--q-panel);border:1px solid var(--q-line);border-radius:20px;padding:24px 22px}
